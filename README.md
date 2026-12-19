@@ -65,3 +65,28 @@ CALCULATE([Total Volumes], Lancamentos[Status] = "Avariado")
 
 **Kleiton Almeida Moraes** — análise de dados e logística.
 São José dos Pinhais / Curitiba — PR e remoto.
+
+## Novidades da versão atualizada (v3)
+
+A planilha `Controle_Volumes_Mercadoria_PowerBI_v3.xlsx` traz duas abas novas:
+
+### 🖱️ Aba Interativo — painel interativo com filtros clicáveis
+
+- Painel interativo no Excel com filtros clicáveis por **categoria, tipo, status e local**.
+- Ao clicar em uma categoria, tipo, status ou local, os **cartões de indicadores e os gráficos mudam na hora**, mostrando só o recorte selecionado.
+- Permite explorar entradas, saídas, saldo e avarias por recorte sem precisar mexer na tabela de lançamentos.
+
+### ⚙️ Aba Automacao — automação Excel + Power BI
+
+- Roteiro de automação do fluxo Excel + Power BI: a tabela de lançamentos do Excel alimenta o relatório do Power BI sem retrabalho manual.
+- **Power Query** para tratar e padronizar os dados na importação (consulta disponível em `Consulta_PowerQuery.pq`).
+- **Medidas DAX** para os indicadores (arquivo `Medidas_DAX.txt`).
+- **Atualização agendada** no Power BI Service para o relatório refletir os lançamentos mais recentes automaticamente.
+
+## Arquivos do repositório
+
+| Arquivo | Descrição |
+|---|---|
+| `Controle_Volumes_Mercadoria_PowerBI_v3.xlsx` | Planilha atualizada, com as abas Interativo e Automacao |
+| `Consulta_PowerQuery.pq` | Consulta Power Query do projeto |
+| `Medidas_DAX.txt` | Medidas DAX do projeto |
