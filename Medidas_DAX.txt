@@ -1,0 +1,11 @@
+Medidas DAX — Controle de Volumes de Mercadoria (Power BI)
+
+Total Volumes = SUM(Lancamentos[Quantidade_Volumes])
+Entradas = CALCULATE([Total Volumes], Lancamentos[Tipo_Movimentacao] = "Entrada")
+Saidas = CALCULATE([Total Volumes], Lancamentos[Tipo_Movimentacao] = "Saída")
+Saldo Estoque = [Entradas] - [Saidas]
+Peso Total Kg = SUM(Lancamentos[Peso_Kg])
+Valor Total = SUM(Lancamentos[Valor_Total])
+Volumes Avaria = CALCULATE([Total Volumes], Lancamentos[Status] = "Avaria")
+% Avaria = DIVIDE([Volumes Avaria], [Total Volumes])
+Calendario = CALENDARAUTO()
